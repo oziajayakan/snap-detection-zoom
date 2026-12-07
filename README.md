@@ -1,54 +1,63 @@
-# Meet & Zoom Vanish (Snap & V-Sign Detection)
+<div align="center">
 
-A local-only Chrome Extension (Manifest V3) that seamlessly replaces your outgoing webcam feed on **Google Meet**, **Zoom Web**, and **local web apps (`localhost` / `127.0.0.1`)** with a captured still image of your empty room—complete with **instant V-sign hand gesture detection**, **finger-snap audio detection**, and **GPU-accelerated Thanos dust transitions**.
+<img src="assets/b_09_bingung.png" alt="Meet & Zoom Vanish" width="420" />
 
-All processing runs 100% locally on your device using bundled MediaPipe WASM models. No analytics, no remote servers, and no audio/video leaves your browser.
+# Meet & Zoom Vanish
 
----
+**A local-only Chrome Extension that replaces your webcam feed with your empty room—triggered instantly by a V-sign hand gesture, finger snap, or shortcut.**
 
-## Key Features
+[![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/mv3/)
+[![Platforms](https://img.shields.io/badge/Supports-Meet%20%7C%20Zoom%20%7C%20Localhost-00ADD8?style=for-the-badge)](https://github.com/oziajayakan/snap-detection-zoom)
+[![Privacy](https://img.shields.io/badge/100%25-Local%20Inference-2ea44f?style=for-the-badge)](meet-vanish-extension/THIRD-PARTY-NOTICES.md)
+[![Saweria](https://img.shields.io/badge/Support-Saweria-orange?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://saweria.co/kyokundesu)
 
-- **Multi-Platform Support**: Works on **Google Meet** (`meet.google.com`), **Zoom Web** (`*.zoom.us`), and **local web applications** (`localhost`, `127.0.0.1`).
-- **Instant V-Sign Gesture Detection**: Automatically active when enabled—show a **V-sign** (index & middle fingers extended, ring & pinky folded) to trigger **Vanish / Appear** immediately without holding.
-- **Finger-Snap Audio Detection**: Optional local microphone transient detector to toggle Vanish/Appear with a finger snap.
-- **Thanos Dust Effect**: Optional GPU-accelerated WebGL particle dissolve & reverse re-formation using on-device person segmentation (`selfie_segmenter.tflite`).
-- **Keyboard Shortcut**: Press `Alt + Shift + V` anytime to toggle between live camera and empty room.
-- **Privacy First**: Zero network requests; captured room frames and preferences stay in `chrome.storage.local`.
+</div>
 
 ---
 
-## Installation
+## ✨ Features
+
+- **Multi-Platform Support** — Works seamlessly on **Google Meet** (`meet.google.com`), **Zoom Web** (`*.zoom.us`), and **local web apps** (`localhost`, `127.0.0.1`).
+- **Instant V-Sign Detection** — Show a **V-sign** (index & middle fingers extended, ring & pinky folded) to trigger **Vanish / Appear** immediately without holding.
+- **Finger-Snap Audio Detection** — Optional local microphone transient detector to toggle with a finger snap.
+- **Thanos Dust Transition** — Optional GPU-accelerated WebGL particle dissolve & reverse re-formation powered by on-device person segmentation (`selfie_segmenter.tflite`).
+- **Keyboard Shortcut** — Press `Alt + Shift + V` anytime to toggle between live camera and empty room.
+- **100% Private** — Runs entirely on-device using bundled MediaPipe WASM models. Zero network requests or telemetry.
+
+---
+
+## 📦 Installation
 
 1. Clone or download this repository:
    ```bash
    git clone https://github.com/oziajayakan/snap-detection-zoom.git
    ```
-2. Open Chrome (`116+`) and navigate to `chrome://extensions`.
+2. Open Chrome (`116+`) and go to `chrome://extensions`.
 3. Enable **Developer mode** (top right).
-4. Click **Load unpacked** and select the `meet-vanish-extension` folder inside the repository.
+4. Click **Load unpacked** and select the `meet-vanish-extension` folder.
 5. Open **Google Meet**, **Zoom Web**, or your local webcam web app and allow camera access.
 
 ---
 
-## Quick Start
+## 🚀 Quick Start
 
 1. Click **Capture empty room** in the floating panel and step out of frame during the 3-second countdown.
-2. Return to frame and use any of the following to toggle **Vanish / Appear**:
-   - Show a **V-sign** hand gesture to the camera.
-   - Click **Vanish / Appear** in the floating panel.
-   - Press `Alt + Shift + V`.
-   - (Optional) Enable **Snap detection** and snap your fingers.
+2. Return to frame and toggle **Vanish / Appear** using:
+   - **V-sign** hand gesture to the camera
+   - **Vanish / Appear** button in the floating panel
+   - `Alt + Shift + V` keyboard shortcut
+   - **Finger snap** (if Snap detection is enabled)
 
 ---
 
-## Support
+## ☕ Support
 
-If you find this project helpful, consider supporting its development:
+If you find this project useful, you can support its development via Saweria:
 
-- **Saweria**: [https://saweria.co/kyokundesu](https://saweria.co/kyokundesu)
+[![Support on Saweria](https://img.shields.io/badge/Saweria-kyokundesu-FF813F?style=for-the-badge)](https://saweria.co/kyokundesu)
 
 ---
 
-## License & Third-Party Notices
+## 📄 Third-Party Notices
 
-See `meet-vanish-extension/THIRD-PARTY-NOTICES.md` for bundled MediaPipe runtime and model notices.
+See [`meet-vanish-extension/THIRD-PARTY-NOTICES.md`](meet-vanish-extension/THIRD-PARTY-NOTICES.md) for bundled MediaPipe runtime and model notices.
